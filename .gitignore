@@ -1,0 +1,66 @@
+# -----------------------------
+# Python artifacts
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.manifest
+*.spec
+
+# -----------------------------
+# Jupyter notebooks
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+.env
+.venv
+env/
+venv/
+*.env
+
+# -----------------------------
+# IDEs / Editors
+# -----------------------------
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# -----------------------------
+# Large input or output data
+# -----------------------------
+Input_Data/      # raw LAZ/LAS files
+Input_Shapefile/ # raw shapefiles
+
+Outputs/         # all runtime outputs
+Sample_Results/CHM/*
+Sample_Results/DEM/*
+Sample_Results/DSM/*
+Sample_Results/veg_risk/*
+
+# -----------------------------
+# Keep only example files in Sample_Results
+# -----------------------------
+!Sample_Results/CHM/example_CHM.tif
+!Sample_Results/DEM/example_DEM.tif
+!Sample_Results/DSM/example_DSM.tif
+!Sample_Results/veg_risk/example_risk_heatmap.tif
+
+# -----------------------------
+# System files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Test temporary files
+# -----------------------------
+tests/tmp/

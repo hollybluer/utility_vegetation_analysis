@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "utility_veg_analysis"
+version = "0.1.0"
+description = "Powerline vegetation analysis using LiDAR data"
+authors = [
+    { name="Your Name", email="youremail@example.com" }
+]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["LiDAR", "vegetation", "powerline", "CHM", "DEM", "DSM"]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/utility_veg_analysis"
+
+[project.dependencies]
+numpy = "*"
+rasterio = "*"
+laspy = "*"
+whitebox = "*"
+folium = "*"
+matplotlib = "*"
+branca = "*"
+geopandas = "*"
